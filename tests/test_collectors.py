@@ -12,6 +12,15 @@ import collectors  # noqa: E402
 TODAY = date(2026, 10, 11)
 
 
+class CleanYamlTest(unittest.TestCase):
+    def test_tabs_become_spaces(self):
+        # Ligne réelle qui rendait toute la source sec-deadlines illisible.
+        self.assertEqual(
+            collectors._clean_yaml("  place: \tFort Collins, CO, USA"),
+            "  place:   Fort Collins, CO, USA",
+        )
+
+
 class ParseDateRangeTest(unittest.TestCase):
     def test_formats(self):
         cases = {

@@ -515,11 +515,16 @@ def fetch_luma(cities=LUMA_CITIES):
 # ---------------------------------------------------------------- académique
 
 
+def _clean_yaml(text):
+    # YAML interdit les tabulations, mais les fichiers édités à la main en contiennent.
+    return text.replace("\t", "  ")
+
+
 def _load_yaml(text):
     # Importé ici : sans PyYAML, seules les deux sources académiques tombent.
     import yaml
 
-    return yaml.safe_load(text) or []
+    return yaml.safe_load(_clean_yaml(text)) or []
 
 
 def parse_sec_deadlines(items, today=None):

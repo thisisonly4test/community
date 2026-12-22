@@ -117,7 +117,7 @@ The side colour gives the kind: purple academic, blue conference, orange hackath
 3. Add it as the `DISCORD_WEBHOOK` repository secret.
 4. Run the workflow manually once with `dry_run` checked to read the digest in the logs, then once without it.
 
-The workflow runs every day at 07:00 UTC.
+The workflow runs every day at 06:23 UTC (GitHub may start it several hours late).
 
 ## Running locally
 

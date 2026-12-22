@@ -9,7 +9,8 @@ on:
         default: false
   # Les sources se mettent à jour au fil de l'eau : un passage par jour suffit.
   schedule:
-    - cron: "0 7 * * *"
+    # Hors heure pile : GitHub retarde ou saute davantage les lancements à :00.
+    - cron: "23 6 * * *"
 
 permissions:
   contents: write
