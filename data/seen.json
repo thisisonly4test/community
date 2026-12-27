@@ -54,6 +54,7 @@
   "dev.events:security-b-sides-sofia-2027-ragbwl96": "2027-03-26",
   "dev.events:software-quality-reliability-and-security-qrs-2027-p3dbfjqi": "2027-07-20",
   "dev.events:using-secure-ai-agents-security-and-privacy-in-the-ai-age-paid-class-317948531": "2027-01-23",
+  "dev.events:using-secure-ai-agents-security-and-privacy-in-the-ai-age-ticket-required-317948531": "2027-01-23",
   "entrypoint|2027-03-15": "2027-03-15",
   "esec fse acm international conference on the foundations of software engineering|2027-07-12": "2027-07-16",
   "eurocrypt european cryptology conference|2027-04-11": "2027-04-15",
@@ -100,5 +101,6 @@
   "uoftctf|2027-01-09": "2027-01-11",
   "usenix security usenix security symposium|2027-08-11": "2027-08-13",
   "using secure ai agents security privacy in the ai age paid class|2027-01-23": "2027-01-23",
+  "using secure ai agents security privacy in the ai age ticket required|2027-01-23": "2027-01-23",
   "www the acm web conference|2027-05-10": "2027-05-14"
 }
